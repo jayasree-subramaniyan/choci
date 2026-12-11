@@ -1,0 +1,72 @@
+* {
+    padding :0px;
+    margin: 0px;
+
+}
+
+nav {
+    background-color: brown;
+    color:rgb(245, 246, 249);
+    padding: 5px;
+}
+
+h1,ul,li {
+    display :inline;
+}
+
+ul {
+    margin-left: 66%;
+}
+ 
+.li:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+input {
+    width: 40%;
+    margin-left: 27%;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.searchbar {
+    margin-align: center;
+}
+
+.box {
+    border-color: brown;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 210px;
+    margin-left: 9%;
+    margin-top: 5%;
+}
+
+.box:hover {
+    background-color: darkslategray;
+    color: white;
+}
+
+.details {
+    text-align: center;
+    margin-top: 70px;
+    border-bottom: 30px;
+
+}
+
+.contact {
+    background-color: bisque;
+}
+
+.form {
+    margin-top: 60px;
+    background-color: khaki;
+    padding:10px;
+}
+
+.upper {
+    background-color: aqua;
+    color: blue;
+}

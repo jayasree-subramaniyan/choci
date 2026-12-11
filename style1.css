@@ -1,0 +1,18 @@
+.upper {
+    background-color: black;
+    color: lightgreen;
+}
+
+.body {
+    background-color:wheat;
+    color: blueviolet
+}
+
+.lower {
+    background-color: beige;
+}
+
+.bottom {
+    background-color: khaki;
+    display: inline;
+}
